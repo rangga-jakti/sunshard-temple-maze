@@ -1,4 +1,4 @@
-# Sunshard Temple: a light-and-shadow maze
+# SUNSHARD: turn stone mirrors to bend sunlight onto the crystal and hold the Sun Gate open. 6 floors, 18 Sunshards, amber and teal keys, shadow snares, par times, 3-star scoring.
 
 [![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 [![rank](https://make.fun/badge/best-maze-game-20261212-1200/rangga-jakti/sunshard-temple-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
